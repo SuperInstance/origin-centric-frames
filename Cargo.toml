@@ -1,0 +1,9 @@
+[package]
+name = "origin-centric-frames"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Relative reference frames between nodes: pairwise transforms, composition, cycle-consistency error bounds"
+repository = "https://github.com/SuperInstance/origin-centric-frames"
+keywords = ["distributed", "reference-frame", "transform", "provenance"]
+categories = ["algorithms", "data-structures"]
